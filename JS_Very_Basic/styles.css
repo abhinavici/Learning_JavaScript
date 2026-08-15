@@ -1,0 +1,28 @@
+.traffic_light {
+    border : 2px solid grey;
+    height: 530px;
+    width: 200px;
+    padding: 0;
+    position: fixed;
+    top: 100px;
+    left: 50vh;
+
+}
+.red, .yellow, .green {
+    border : 2px solid grey;
+    height: 150px;
+    width: 150px;
+    margin: 20px 25px;
+    padding: 0;
+    
+}
+.red {
+    background: #f00;
+}
+.yellow {
+    background: #ff0;
+}
+.green {
+    background: #0f0;
+
+}
